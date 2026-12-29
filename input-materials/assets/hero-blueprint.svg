@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" role="img" aria-label="5-Axis Precision Machined Housing Technical Blueprint">
+  <defs>
+    <pattern id="grid-sm" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1E293B" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="grid-lg" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#grid-sm)"/>
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#334155" stroke-width="1"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#475569" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+
+  <rect width="640" height="460" rx="10" fill="#0F172A"/>
+  <rect x="12" y="12" width="616" height="436" rx="6" fill="url(#grid-lg)" stroke="#334155" stroke-width="1.2"/>
+
+  <!-- Outer Drawing Border -->
+  <rect x="24" y="24" width="592" height="412" fill="none" stroke="#475569" stroke-width="1"/>
+
+  <!-- Front View: Concentric 5-Axis Housing -->
+  <g transform="translate(205, 208)">
+    <!-- Centerlines -->
+    <line x1="-145" y1="0" x2="145" y2="0" stroke="#0F766E" stroke-width="1" stroke-dasharray="14 4 3 4"/>
+    <line x1="0" y1="-145" x2="0" y2="145" stroke="#0F766E" stroke-width="1" stroke-dasharray="14 4 3 4"/>
+
+    <!-- Outer Flange & Machined Ribs -->
+    <circle cx="0" cy="0" r="112" fill="#1E293B" fill-opacity="0.55" stroke="#E2E8F0" stroke-width="2"/>
+    <circle cx="0" cy="0" r="96" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="78" fill="none" stroke="#C2410C" stroke-width="1" stroke-dasharray="6 4"/>
+    <circle cx="0" cy="0" r="60" fill="#0F172A" stroke="#E2E8F0" stroke-width="2"/>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+    <!-- 8 Radial Bolt Holes on Pitch Circle R=78 -->
+    <g fill="#0F172A" stroke="#F8FAFC" stroke-width="1.4">
+      <circle cx="78" cy="0" r="6.5"/>
+      <circle cx="-78" cy="0" r="6.5"/>
+      <circle cx="0" cy="78" r="6.5"/>
+      <circle cx="0" cy="-78" r="6.5"/>
+      <circle cx="55.15" cy="55.15" r="6.5"/>
+      <circle cx="-55.15" cy="55.15" r="6.5"/>
+      <circle cx="55.15" cy="-55.15" r="6.5"/>
+      <circle cx="-55.15" cy="-55.15" r="6.5"/>
+    </g>
+
+    <!-- Counterbore outer rings -->
+    <g fill="none" stroke="#94A3B8" stroke-width="0.9">
+      <circle cx="78" cy="0" r="10.5"/>
+      <circle cx="-78" cy="0" r="10.5"/>
+      <circle cx="0" cy="78" r="10.5"/>
+      <circle cx="0" cy="-78" r="10.5"/>
+      <circle cx="55.15" cy="55.15" r="10.5"/>
+      <circle cx="-55.15" cy="55.15" r="10.5"/>
+      <circle cx="55.15" cy="-55.15" r="10.5"/>
+      <circle cx="-55.15" cy="-55.15" r="10.5"/>
+    </g>
+
+    <!-- Internal Spline / Keyway Detail -->
+    <rect x="-8" y="-64" width="16" height="9" fill="#0F172A" stroke="#E2E8F0" stroke-width="1.4"/>
+    <line x1="-112" y1="-128" x2="112" y2="-128" stroke="#CBD5E1" stroke-width="1"/>
+    <line x1="-112" y1="-116" x2="-112" y2="-134" stroke="#CBD5E1" stroke-width="0.9"/>
+    <line x1="112" y1="-116" x2="112" y2="-134" stroke="#CBD5E1" stroke-width="0.9"/>
+    <rect x="-56" y="-139" width="112" height="19" rx="3" fill="#0F172A" stroke="#C2410C" stroke-width="1"/>
+    <text x="0" y="-126" text-anchor="middle" fill="#FDBA74" font-family="ui-monospace, monospace" font-size="11" font-weight="600">Ø92.000 ±0.003</text>
+
+    <!-- Section A-A Cutting Plane -->
+    <line x1="-130" y1="0" x2="-116" y2="0" stroke="#EA580C" stroke-width="2.2"/>
+    <line x1="116" y1="0" x2="130" y2="0" stroke="#EA580C" stroke-width="2.2"/>
+    <text x="-136" y="-8" fill="#FB923C" font-family="ui-monospace, monospace" font-size="11" font-weight="700">A</text>
+    <text x="126" y="-8" fill="#FB923C" font-family="ui-monospace, monospace" font-size="11" font-weight="700">A</text>
+  </g>
+
+  <!-- Right Side: Cross-Section A-A -->
+  <g transform="translate(415, 96)">
+    <text x="72" y="-14" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">SECTION A-A (2:1)</text>
+    <!-- Upper Hatched Wall -->
+    <path d="M 10 0 H 126 V 42 H 84 V 24 H 42 V 42 H 10 Z" fill="url(#hatch)" stroke="#E2E8F0" stroke-width="1.8"/>
+    <!-- Lower Hatched Wall -->
+    <path d="M 10 176 H 126 V 134 H 84 V 152 H 42 V 134 H 10 Z" fill="url(#hatch)" stroke="#E2E8F0" stroke-width="1.8"/>
+    <!-- Centerline -->
+    <line x1="-8" y1="88" x2="148" y2="88" stroke="#0F766E" stroke-width="1" stroke-dasharray="12 4 3 4"/>
+    <!-- Bore Lines -->
+    <line x1="10" y1="42" x2="10" y2="134" stroke="#64748B" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="126" y1="42" x2="126" y2="134" stroke="#64748B" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <!-- Depth Dimension -->
+    <line x1="10" y1="196" x2="126" y2="196" stroke="#CBD5E1" stroke-width="1"/>
+    <line x1="10" y1="180" x2="10" y2="202" stroke="#CBD5E1" stroke-width="0.9"/>
+    <line x1="126" y1="180" x2="126" y2="202" stroke="#CBD5E1" stroke-width="0.9"/>
+    <text x="68" y="212" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11">28.50 ±0.005</text>
+
+    <!-- GD&T Feature Control Frame -->
+    <g transform="translate(8, 228)">
+      <rect x="0" y="0" width="24" height="22" fill="#0F172A" stroke="#14B8A6" stroke-width="1.2"/>
+      <rect x="24" y="0" width="66" height="22" fill="#0F172A" stroke="#14B8A6" stroke-width="1.2"/>
+      <rect x="90" y="0" width="22" height="22" fill="#0F172A" stroke="#14B8A6" stroke-width="1.2"/>
+      <rect x="112" y="0" width="22" height="22" fill="#0F172A" stroke="#14B8A6" stroke-width="1.2"/>
+      <text x="12" y="15" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="12">◎</text>
+      <text x="57" y="15" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="11">Ø0.002</text>
+      <text x="101" y="15" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="11">A</text>
+      <text x="123" y="15" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="11">B</text>
+    </g>
+  </g>
+
+  <!-- Engineering Title Block Bottom -->
+  <g transform="translate(24, 378)">
+    <rect x="0" y="0" width="592" height="58" fill="#0B1220" stroke="#475569" stroke-width="1"/>
+    <line x1="210" y1="0" x2="210" y2="58" stroke="#475569" stroke-width="1"/>
+    <line x1="390" y1="0" x2="390" y2="58" stroke="#475569" stroke-width="1"/>
+    <line x1="495" y1="0" x2="495" y2="58" stroke="#475569" stroke-width="1"/>
+    <text x="14" y="22" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">DWG NO. / PART</text>
+    <text x="14" y="42" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="12" font-weight="700">KP-5X-2026-HD01 REV.C</text>
+    <text x="224" y="22" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">MATERIAL / FINISH</text>
+    <text x="224" y="42" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11">40CrNiMoA · Ra 0.2 μm</text>
+    <text x="404" y="22" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">TOLERANCE</text>
+    <text x="404" y="42" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="12" font-weight="700">±0.002 mm</text>
+    <text x="508" y="22" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">CMM LAB</text>
+    <text x="508" y="42" fill="#FB923C" font-family="ui-monospace, monospace" font-size="11" font-weight="700">20°C PASS</text>
+  </g>
+</svg>

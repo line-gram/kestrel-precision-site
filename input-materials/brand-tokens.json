@@ -1,0 +1,47 @@
+{
+  "colors": {
+    "bg_canvas": "#F4F6F9",
+    "bg_surface": "#FFFFFF",
+    "bg_dark": "#0F172A",
+    "bg_dark_elevated": "#1E293B",
+    "text_primary": "#0F172A",
+    "text_secondary": "#475569",
+    "text_on_dark": "#F8FAFC",
+    "text_muted_on_dark": "#94A3B8",
+    "border_subtle": "#E2E8F0",
+    "border_strong": "#CBD5E1",
+    "accent_primary": "#C2410C",
+    "accent_hover": "#9A3412",
+    "accent_soft": "#FFF7ED",
+    "metrology_pass": "#0F766E",
+    "metrology_soft": "#F0FDFA",
+    "error": "#B91C1C",
+    "error_soft": "#FEF2F2"
+  },
+  "typography": {
+    "font_sans": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif",
+    "font_mono": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace",
+    "scale": {
+      "hero_h1": "clamp(2rem, 3.6vw, 3.125rem)",
+      "section_h2": "clamp(1.5rem, 2.4vw, 2.125rem)",
+      "card_h3": "1.125rem",
+      "body": "1rem",
+      "small": "0.875rem",
+      "mono_spec": "0.8125rem"
+    }
+  },
+  "layout": {
+    "container_max_width": "1240px",
+    "header_height": "72px",
+    "section_padding_y_desktop": "80px",
+    "section_padding_y_mobile": "56px",
+    "radius_sm": "4px",
+    "radius_md": "8px",
+    "radius_lg": "12px",
+    "breakpoints": {
+      "desktop": 1200,
+      "tablet": 768,
+      "mobile": 375
+    }
+  }
+}

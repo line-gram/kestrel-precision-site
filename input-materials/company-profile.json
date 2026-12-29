@@ -1,0 +1,196 @@
+{
+  "brand": {
+    "name_zh": "隼翼精密零部件有限公司",
+    "name_en": "Kestrel Precision Components Co., Ltd.",
+    "short_name": "KESTREL PRECISION",
+    "tagline_zh": "微米级五轴精密制造 · 为严苛工业而生",
+    "tagline_en": "Micron-Level 5-Axis Precision Manufacturing for Mission-Critical Industries",
+    "domain": "kestrel-precision.example",
+    "email": "rfq@kestrel-precision.example",
+    "phone": "+86 (0512) 0100-8351",
+    "address_zh": "中国江苏省苏州工业园区启明精密制造大道 188 号（虚构示范地址）",
+    "address_en": "No. 188 Qiming Precision Blvd, Suzhou Industrial Park, Jiangsu 215021, China (Fictional Sample)",
+    "founded_year": 2016,
+    "facility_area_sqm": 14500,
+    "fictional_notice_zh": "本企业及所有认证编号、地址与联系方式均为 ClawHunt #8351 评测任务虚构数据。",
+    "fictional_notice_en": "All company details, certificate IDs, addresses, and contacts are fictional sample data for ClawHunt #8351."
+  },
+  "hero_kpis": [
+    {
+      "id": "tolerance",
+      "value": "±0.002 mm",
+      "label_zh": "最高加工公差",
+      "label_en": "Tightest Tolerance"
+    },
+    {
+      "id": "leadtime",
+      "value": "72 h",
+      "label_zh": "快反打样交付",
+      "label_en": "Rapid Prototyping"
+    },
+    {
+      "id": "otd",
+      "value": "99.4%",
+      "label_zh": "准时交付率",
+      "label_en": "On-Time Delivery"
+    },
+    {
+      "id": "ppm",
+      "value": "< 18 PPM",
+      "label_zh": "出厂批次不良率",
+      "label_en": "Outgoing Defect Rate"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "5axis-cnc",
+      "code": "CAP-01",
+      "title_zh": "五轴联动精密铣削",
+      "title_en": "5-Axis Simultaneous CNC Milling",
+      "summary_zh": "一次装夹完成复杂空间曲面、深腔薄壁与多角度交叉孔加工，消除二次装夹累积误差。",
+      "summary_en": "Single-setup machining for complex contours, thin-wall cavities, and compound-angle bores without cumulative datum shift.",
+      "tolerance": "±0.003 mm",
+      "envelope": "Ø600 × 450 mm",
+      "equipment_count": "16 台",
+      "equipment_count_en": "16 Units",
+      "surface_finish": "Ra 0.2 μm"
+    },
+    {
+      "id": "swiss-turning",
+      "code": "CAP-02",
+      "title_zh": "精密走心机微细车削",
+      "title_en": "Swiss-Type Micro Turning",
+      "summary_zh": "专攻细长轴、微创医疗螺钉与伺服阀芯等高长径比精密回转体，支持背轴同步车铣复合。",
+      "summary_en": "Engineered for high-L/D shafts, surgical micro-fasteners, and servo spools with synchronized sub-spindle mill-turn.",
+      "tolerance": "±0.002 mm",
+      "envelope": "Ø1.0 – Ø32 mm",
+      "equipment_count": "18 台",
+      "equipment_count_en": "18 Units",
+      "surface_finish": "Ra 0.15 μm"
+    },
+    {
+      "id": "wire-edm",
+      "code": "CAP-03",
+      "title_zh": "精密慢走丝与镜面电火花",
+      "title_en": "Precision Wire EDM & Micro-Sinker",
+      "summary_zh": "面向硬质合金、淬火模具钢及超薄弹性齿圈的无切削应力加工，实现锐利内清角与微缝切割。",
+      "summary_en": "Zero-cutting-force machining for hardened tool steels and thin-wall flexsplines with razor-sharp internal corners.",
+      "tolerance": "±0.002 mm",
+      "envelope": "400 × 300 × 220 mm",
+      "equipment_count": "8 台",
+      "equipment_count_en": "8 Units",
+      "surface_finish": "Ra 0.25 μm"
+    },
+    {
+      "id": "surface-finish",
+      "code": "CAP-04",
+      "title_zh": "洁净表面处理与热处理",
+      "title_en": "Cleanroom Finishing & Heat Treatment",
+      "summary_zh": "配套硬质阳极氧化、医用钝化、化学镀镍、真空回火及超声波洁净清洗，满足高真空与洁净室装配要求。",
+      "summary_en": "In-house hard anodizing, medical passivation, electroless nickel, vacuum tempering, and ultrasonic cleanroom packaging.",
+      "tolerance": "膜厚 ±2 μm",
+      "envelope": "批次全溯源",
+      "equipment_count": "3 条产线",
+      "equipment_count_en": "3 Lines",
+      "surface_finish": "Class 1000 洁净包装"
+    }
+  ],
+  "equipment_fleet": [
+    {
+      "model": "KP-5X600 Pro",
+      "type_zh": "五轴联动立式加工中心",
+      "type_en": "5-Axis Simultaneous Machining Center",
+      "qty": 16,
+      "accuracy": "定位 ±0.002 mm / 重复 ±0.001 mm",
+      "travel": "600 × 500 × 450 mm"
+    },
+    {
+      "model": "KP-SW26 Twin",
+      "type_zh": "9 轴精密走心式车铣中心",
+      "type_en": "9-Axis Swiss-Type Mill-Turn Center",
+      "qty": 18,
+      "accuracy": "圆度 ≤ 0.0012 mm / 重复 ±0.001 mm",
+      "travel": "最大棒材 Ø32 mm"
+    },
+    {
+      "model": "KP-EDM400 Oil",
+      "type_zh": "油浴精密慢走丝线切割机",
+      "type_en": "Oil-Submerged Precision Wire EDM",
+      "qty": 8,
+      "accuracy": "轮廓 ±0.002 mm / 表面 Ra 0.2 μm",
+      "travel": "400 × 300 × 220 mm"
+    },
+    {
+      "model": "MetroScan CMM-710",
+      "type_zh": "恒温桥式三坐标测量机（20°C ±0.5°C）",
+      "type_en": "Bridge CMM in 20°C ±0.5°C Metrology Lab",
+      "qty": 4,
+      "accuracy": "MPEE 0.9 + L/350 μm",
+      "travel": "700 × 1000 × 600 mm"
+    }
+  ],
+  "quality_steps": [
+    {
+      "step": "01",
+      "code": "IQC",
+      "title_zh": "原材料光谱复验与炉号溯源",
+      "title_en": "Incoming Material Spectroscopy & Heat-Lot Traceability",
+      "desc_zh": "每批钛合金、不锈钢与特种铝合金入库前核验钢厂材质报告（EN 10204 3.1），并使用手持式 XRF 光谱仪抽检合金成分。",
+      "desc_en": "Every raw billet lot is verified against mill test certificates (EN 10204 3.1) plus XRF alloy verification prior to release.",
+      "metric": "100% 炉号绑定"
+    },
+    {
+      "step": "02",
+      "code": "FAI",
+      "title_zh": "首件全尺寸 FAI 签核",
+      "title_en": "Full-Dimension First Article Inspection (FAI)",
+      "desc_zh": "任何批次首件必须进入 20°C 恒温计量室完成 100% 气泡图尺寸复核，按 AS9102 标准输出首件报告后方可放行量产。",
+      "desc_en": "First-off parts undergo 100% ballooned drawing verification in our 20°C lab with AS9102-formatted sign-off before production.",
+      "metric": "100% 关键尺寸覆盖"
+    },
+    {
+      "step": "03",
+      "code": "IPQC",
+      "title_zh": "机内测头在线监控与 SPC 过程控制",
+      "title_en": "In-Process Probing & Real-Time SPC",
+      "desc_zh": "关键工序配置红外机内测头自动补偿刀具磨损，每 20 件采集关键尺寸 CPK 趋势，确保核心公差 CPK ≥ 1.67。",
+      "desc_en": "Automated on-machine probes compensate tool wear while SPC sampling every 20 pieces sustains CPK ≥ 1.67 on CTQ features.",
+      "metric": "CPK ≥ 1.67"
+    },
+    {
+      "step": "04",
+      "code": "OQC",
+      "title_zh": "三坐标全检与数字化批次出货报告",
+      "title_en": "Final CMM Verification & Digital CoC Package",
+      "desc_zh": "出厂前依据 AQL 或客户 100% 全检协议完成 CMM、圆度仪与表面粗糙度复验，随箱附带二维码可追溯质检包。",
+      "desc_en": "Final CMM, roundness, and profilometer checks ship with a serialized Certificate of Conformance and full dimensional dataset.",
+      "metric": "< 18 PPM 不良率"
+    }
+  ],
+  "certifications": [
+    {
+      "standard": "ISO 9001:2015",
+      "scope_zh": "通用工业精密机械零部件加工质量管理体系",
+      "scope_en": "Quality Management System for Precision Machined Components",
+      "cert_id": "KP-DEMO-9001-2026"
+    },
+    {
+      "standard": "IATF 16949:2016",
+      "scope_zh": "汽车电驱与传感器高精度金属部件制造体系",
+      "scope_en": "Automotive Powertrain & Sensor Precision Component Manufacturing",
+      "cert_id": "KP-DEMO-16949-2026"
+    },
+    {
+      "standard": "ISO 13485:2016",
+      "scope_zh": "外科微创器械与植入级金属精密件洁净加工",
+      "scope_en": "Medical Device Precision Titanium & Surgical Instrument Machining",
+      "cert_id": "KP-DEMO-13485-2026"
+    },
+    {
+      "standard": "AS9100D",
+      "scope_zh": "航空光电吊舱与飞行器传感结构件制造规范",
+      "scope_en": "Aerospace Optical Gimbal & Flight Sensor Structural Machining",
+      "cert_id": "KP-DEMO-9100D-2026"
+    }
+  ]
+}

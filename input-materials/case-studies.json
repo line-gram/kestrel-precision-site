@@ -1,0 +1,56 @@
+[
+  {
+    "id": "case-robotics",
+    "tag_zh": "工业机器人 · 精密传动",
+    "tag_en": "Robotics · Precision Drivetrain",
+    "client_zh": "华东某协作机器人头部厂商（虚构示范客户）",
+    "client_en": "Tier-1 Collaborative Robotics OEM (Fictional Case)",
+    "title_zh": "谐波关节薄壁壳体批量化公差稳定至 ±0.003 mm",
+    "title_en": "Stabilizing Thin-Wall Cobot Joint Housings at ±0.003 mm in Volume",
+    "challenge_zh": "客户原供应商在两工序装夹中出现轴承位同轴度飘移，导致整机装配噪声超标、返工率高达 7.8%。",
+    "challenge_en": "Previous 2-setup machining caused bearing bore coaxiality drift, driving 7.8% assembly rework and acoustic rejection.",
+    "solution_zh": "隼翼工程团队重构零点定位夹具与五轴一次装夹刀路，并引入粗加工后 2 小时真空去应力退火及机内测头补偿。",
+    "solution_en": "Engineered a zero-point 5-axis single-setup fixture combined with intermediate vacuum stress relief and in-process probing.",
+    "metrics": [
+      { "value": "0.0028 mm", "label_zh": "实测同轴度均值", "label_en": "Measured Coaxiality" },
+      { "value": "99.7%", "label_zh": "一次装配直通率", "label_en": "First-Pass Yield" },
+      { "value": "-38%", "label_zh": "综合交付周期缩短", "label_en": "Lead-Time Reduction" }
+    ]
+  },
+  {
+    "id": "case-medical",
+    "tag_zh": "医疗器械 · 微创外科",
+    "tag_en": "Medical · Minimally Invasive",
+    "client_zh": "欧洲某微创内窥镜系统研发商（虚构示范客户）",
+    "client_en": "European Surgical Endoscopy Innovator (Fictional Case)",
+    "title_zh": "72 小时完成 Ti-6Al-4V 微细铰接组件三轮迭代验证",
+    "title_en": "72-Hour Rapid Iteration of Ti-6Al-4V Micro Articulation Components",
+    "challenge_zh": "临床定型前需快速验证 Ø0.6 mm 微型交叉拉丝孔对关节弯曲疲劳寿命的影响，传统外协打样需 3 周以上。",
+    "challenge_en": "Pre-clinical freeze required rapid testing of Ø0.6 mm wire-routing geometry; legacy shops quoted 3+ weeks per iteration.",
+    "solution_zh": "启用走心机快反通道与在线 DFM 反馈，72 小时交付首批 20 套含电解抛光与 40 倍镜检报告的验证件。",
+    "solution_en": "Activated rapid Swiss-turn prototyping cell with same-day DFM feedback, shipping 20 electropolished & inspected sets in 72h.",
+    "metrics": [
+      { "value": "72 h", "label_zh": "单轮打样周期", "label_en": "Turnaround per Rev" },
+      { "value": "0 毛刺", "label_zh": "40× 显微镜全检", "label_en": "Burrs @ 40× Scope" },
+      { "value": "120,000+", "label_zh": "疲劳弯曲循环达标", "label_en": "Flex Cycles Passed" }
+    ]
+  },
+  {
+    "id": "case-semi",
+    "tag_zh": "半导体设备 · 高真空腔体",
+    "tag_en": "Semiconductor · UHV Hardware",
+    "client_zh": "国内某半导体薄膜沉积装备企业（虚构示范客户）",
+    "client_en": "Semiconductor Thin-Film Equipment Maker (Fictional Case)",
+    "title_zh": "Ø240 mm 高真空 316L 密封环实现 10⁻⁹ 级氦检漏零失效",
+    "title_en": "Zero-Leak Ø240 mm 316L UHV Seal Rings at 10⁻⁹ Pa·m³/s",
+    "challenge_zh": "大直径薄法兰在切削后极易翘曲，密封槽微米级振纹造成高真空腔体保压测试反复失败。",
+    "challenge_en": "Large thin flanges warped post-machining; microscopic chatter on seal lands caused repeated UHV leak test failures.",
+    "solution_zh": "采用恒温低应力真空吸盘装夹、PCD 精车工艺及无硅超声波洁净产线，每件均完成氦质谱检漏与平面度全测。",
+    "solution_en": "Deployed temperature-stabilized vacuum chucking, precision finish turning, and 100% helium leak testing in cleanroom flow.",
+    "metrics": [
+      { "value": "Ra 0.08 μm", "label_zh": "密封槽实测粗糙度", "label_en": "Seal Groove Finish" },
+      { "value": "0.0024 mm", "label_zh": "大口径平面度", "label_en": "Flatness across Ø240" },
+      { "value": "100%", "label_zh": "氦质谱检漏通过率", "label_en": "He Leak Pass Rate" }
+    ]
+  }
+]

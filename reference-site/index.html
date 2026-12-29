@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隼翼精密零部件有限公司 | Kestrel Precision Components — 微米级五轴 CNC 精密制造</title>
+  <meta name="description" content="隼翼精密零部件有限公司（虚构示范企业）：微米级五轴联动 CNC、精密走心机车削、慢走丝加工与恒温三坐标检测。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content" data-i18n="skip">跳至主内容</a>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#top" aria-label="Kestrel Precision Home">
+        <img src="assets/logo.svg" alt="" width="36" height="36" class="brand-logo">
+        <span class="brand-text">
+          <span class="brand-title" id="brand-name-display">隼翼精密</span>
+          <span class="brand-sub mono">KESTREL PRECISION</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#capabilities" data-i18n="nav_capabilities">精密工艺</a>
+        <a href="#products" data-i18n="nav_products">产品目录</a>
+        <a href="#estimator" data-i18n="nav_estimator">交期估算</a>
+        <a href="#quality" data-i18n="nav_quality">质量体系</a>
+        <a href="#cases" data-i18n="nav_cases">行业案例</a>
+        <a href="#faq" data-i18n="nav_faq">常见问题</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-ghost btn-lang mono" id="lang-toggle" aria-label="Switch Language">
+          EN
+        </button>
+        <button type="button" class="btn-outline btn-tray" id="tray-open-btn" aria-haspopup="dialog">
+          <span data-i18n="nav_tray">询价清单</span>
+          <span class="tray-badge mono" id="tray-count">0</span>
+        </button>
+        <a href="#rfq" class="btn-primary header-rfq-cta" data-i18n="nav_rfq">获取报价</a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobile-nav" hidden aria-label="Mobile Navigation">
+      <div class="container mobile-nav-inner">
+        <a href="#capabilities" data-i18n="nav_capabilities">精密工艺</a>
+        <a href="#products" data-i18n="nav_products">产品目录</a>
+        <a href="#estimator" data-i18n="nav_estimator">交期估算</a>
+        <a href="#quality" data-i18n="nav_quality">质量体系</a>
+        <a href="#cases" data-i18n="nav_cases">行业案例</a>
+        <a href="#faq" data-i18n="nav_faq">常见问题</a>
+        <a href="#rfq" class="btn-primary mobile-nav-cta" data-i18n="nav_rfq">获取报价</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill mono" data-i18n="hero_badge">ISO 9001 · ISO 13485 · AS9100D 示范精密工厂</div>
+          <h1 class="hero-title" data-i18n="hero_h1">微米级精密零部件，从 72 小时快反打样到稳定量产</h1>
+          <p class="hero-subtitle" data-i18n="hero_sub">隼翼精密专注五轴联动 CNC、9 轴走心微细车削与慢走丝加工，为工业机器人、微创医疗、半导体与航空传感客户提供最高 ±0.002 mm 公差与全流程三坐标可追溯交付。</p>
+
+          <div class="hero-cta-row">
+            <a href="#products" class="btn-primary btn-lg" data-i18n="hero_cta_primary">浏览典型精密件</a>
+            <a href="#rfq" class="btn-outline btn-lg" data-i18n="hero_cta_secondary">提交图纸与询盘</a>
+          </div>
+
+          <div class="kpi-strip" id="hero-kpis" aria-label="Key Manufacturing Metrics"></div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="blueprint-frame">
+            <img src="assets/hero-blueprint.svg" alt="5-Axis Precision Machined Housing Technical Blueprint" width="640" height="460">
+            <figcaption class="blueprint-caption mono" data-i18n="hero_blueprint_caption">
+              实时示范图档 · 5 轴一次装夹轴承同轴度控制 ≤ 0.002 mm
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities & Equipment Fleet -->
+    <section class="section section-surface" id="capabilities">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker mono" data-i18n="cap_kicker">CAPABILITIES &amp; FLEET</p>
+          <h2 class="section-title" data-i18n="cap_title">四维精密制造能力与高端设备矩阵</h2>
+          <p class="section-sub" data-i18n="cap_sub">从微米级细长轴到复杂薄壁五轴曲面，全套自有机加工与恒温计量产线保障批次交付一致性。</p>
+        </div>
+
+        <div class="capabilities-grid" id="capabilities-grid"></div>
+
+        <div class="fleet-panel">
+          <div class="fleet-panel-header">
+            <h3 data-i18n="fleet_title">核心生产与计量设备清单（46 台自有主机）</h3>
+            <span class="status-tag mono">20°C ±0.5°C METROLOGY LAB</span>
+          </div>
+          <div class="table-scroll" role="region" aria-label="Equipment Fleet Table" tabindex="0">
+            <table class="spec-table">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="fleet_col_model">设备型号（示范）</th>
+                  <th scope="col" data-i18n="fleet_col_type">设备类别</th>
+                  <th scope="col" data-i18n="fleet_col_qty">台数</th>
+                  <th scope="col" data-i18n="fleet_col_acc">精度指标</th>
+                  <th scope="col" data-i18n="fleet_col_travel">最大行程 / 规格</th>
+                </tr>
+              </thead>
+              <tbody id="fleet-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Precision Products Catalog -->
+    <section class="section section-canvas" id="products">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker mono" data-i18n="prod_kicker">PARTS CATALOG</p>
+          <h2 class="section-title" data-i18n="prod_title">典型精密零部件目录</h2>
+          <p class="section-sub" data-i18n="prod_sub">涵盖机器人传动、微创医疗、航空光电与半导体高真空核心零件；支持按工艺筛选、查看完整工程规格并一键加入询价清单。</p>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="filter-pills" id="category-filters" role="group" aria-label="Process Category Filter">
+            <button type="button" class="pill-btn active" data-category="all" aria-pressed="true" data-i18n="filter_all">全部工艺</button>
+            <button type="button" class="pill-btn" data-category="5axis" aria-pressed="false" data-i18n="filter_5axis">五轴复杂件</button>
+            <button type="button" class="pill-btn" data-category="swiss" aria-pressed="false" data-i18n="filter_swiss">精密走心件</button>
+            <button type="button" class="pill-btn" data-category="millturn" aria-pressed="false" data-i18n="filter_millturn">车铣复合</button>
+            <button type="button" class="pill-btn" data-category="medsemi" aria-pressed="false" data-i18n="filter_medsemi">医疗与半导体</button>
+          </div>
+
+          <div class="catalog-controls">
+            <div class="search-box">
+              <label for="product-search" class="sr-only">Search parts</label>
+              <input type="search" id="product-search" class="input-field" placeholder="搜索零件名称、SKU、材料或行业…" autocomplete="off">
+            </div>
+            <div class="sort-box">
+              <label for="product-sort" class="sr-only">Sort parts</label>
+              <select id="product-sort" class="select-field">
+                <option value="default" data-i18n="sort_default">默认排序</option>
+                <option value="tolerance" data-i18n="sort_tolerance">公差由严到宽</option>
+                <option value="leadtime" data-i18n="sort_leadtime">打样交期由短到长</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <p class="catalog-status mono" id="catalog-count" aria-live="polite"></p>
+
+        <div class="products-grid" id="products-grid"></div>
+
+        <div class="empty-state" id="products-empty" hidden>
+          <h3 data-i18n="prod_empty_title">未找到匹配的精密零部件</h3>
+          <p data-i18n="prod_empty_desc">请尝试调整关键词或切换工艺分类，也可直接提交定制图纸询盘。</p>
+          <button type="button" class="btn-outline" id="reset-filters-btn" data-i18n="prod_empty_reset">重置全部筛选</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Process & Lead-Time Estimator -->
+    <section class="section section-dark" id="estimator">
+      <div class="container">
+        <div class="section-header section-header-dark">
+          <p class="section-kicker mono" data-i18n="est_kicker">PROCESS &amp; LEAD-TIME ESTIMATOR</p>
+          <h2 class="section-title" data-i18n="est_title">工艺路线与交期快速估算器</h2>
+          <p class="section-sub" data-i18n="est_sub">选择目标材料、公差等级与批量区间，即时获取推荐加工路线、必检计量协议与参考交付周期。</p>
+        </div>
+
+        <div class="estimator-grid">
+          <div class="estimator-inputs">
+            <div class="form-group">
+              <label for="est-material" class="dark-label" data-i18n="est_mat_label">1. 选用材料</label>
+              <select id="est-material" class="dark-select">
+                <option value="al7075">7075-T651 Aerospace Aluminum / 航空铝合金</option>
+                <option value="ss316l">316L VIM-VAR Stainless / 真空熔炼不锈钢</option>
+                <option value="ti64">Ti-6Al-4V ELI Titanium / 医用及航空钛合金</option>
+                <option value="peek">Medical-Grade PEEK / 特种工程塑料</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="est-tolerance" class="dark-label" data-i18n="est_tol_label">2. 关键公差等级</label>
+              <select id="est-tolerance" class="dark-select">
+                <option value="std">±0.020 mm (ISO 2768-f 标准精密)</option>
+                <option value="prec" selected>±0.005 mm (高精度五轴/车铣)</option>
+                <option value="ultra">±0.002 mm (超精密走心/磨削/慢走丝)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="est-qty" class="dark-label" data-i18n="est_qty_label">3. 目标需求批量</label>
+              <select id="est-qty" class="dark-select">
+                <option value="proto">1 – 10 pcs (快反打样 Prototype)</option>
+                <option value="pilot">50 – 500 pcs (小批验证 Pilot)</option>
+                <option value="volume">1,000+ pcs (稳定量产 Volume)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="estimator-output" aria-live="polite">
+            <div class="est-metric-grid">
+              <div class="est-metric">
+                <span class="est-label" data-i18n="est_out_route">推荐工艺路线</span>
+                <strong class="est-value" id="est-res-route">—</strong>
+              </div>
+              <div class="est-metric">
+                <span class="est-label" data-i18n="est_out_lead">预计交付周期</span>
+                <strong class="est-value mono accent-text" id="est-res-lead">—</strong>
+              </div>
+              <div class="est-metric">
+                <span class="est-label" data-i18n="est_out_qc">必检质控协议</span>
+                <strong class="est-value" id="est-res-qc">—</strong>
+              </div>
+              <div class="est-metric">
+                <span class="est-label" data-i18n="est_out_cost">参考加工难度系数</span>
+                <strong class="est-value mono teal-text" id="est-res-cost">—</strong>
+              </div>
+            </div>
+            <div class="estimator-footer">
+              <button type="button" class="btn-primary" id="est-apply-btn" data-i18n="est_apply_btn">以此配置预填询盘表单</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quality Assurance & Metrology -->
+    <section class="section section-surface" id="quality">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker mono" data-i18n="qual_kicker">QUALITY &amp; METROLOGY</p>
+          <h2 class="section-title" data-i18n="qual_title">四道质量门控与恒温三坐标计量闭环</h2>
+          <p class="section-sub" data-i18n="qual_sub">20°C ±0.5°C 恒温计量实验室，确保每一批次精密件具备可追溯的钢厂材质与全尺寸实测数据。</p>
+        </div>
+
+        <div class="quality-steps-grid" id="quality-steps-grid"></div>
+
+        <div class="certs-block">
+          <h3 class="certs-heading" data-i18n="cert_title">质量管理体系示范认证</h3>
+          <div class="certs-grid" id="certs-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industry Case Studies -->
+    <section class="section section-canvas" id="cases">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker mono" data-i18n="cases_kicker">INDUSTRY CASE STUDIES</p>
+          <h2 class="section-title" data-i18n="cases_title">高门槛行业标杆交付案例</h2>
+          <p class="section-sub" data-i18n="cases_sub">以实测公差、装配直通率与交期压缩数据，解决严苛工业工况下的精密制造瓶颈。</p>
+        </div>
+
+        <div class="cases-grid" id="cases-grid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section section-surface" id="faq">
+      <div class="container container-narrow">
+        <div class="section-header">
+          <p class="section-kicker mono" data-i18n="faq_kicker">TECHNICAL FAQ</p>
+          <h2 class="section-title" data-i18n="faq_title">工程师常见技术问答</h2>
+          <p class="section-sub" data-i18n="faq_sub">关于图纸格式、微米级公差边界、CMM 报告及 NDA 保密流程的快速说明。</p>
+        </div>
+
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- Technical RFQ Section -->
+    <section class="section section-canvas" id="rfq">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker mono" data-i18n="rfq_kicker">TECHNICAL RFQ</p>
+          <h2 class="section-title" data-i18n="rfq_title">提交技术询盘（RFQ）</h2>
+          <p class="section-sub" data-i18n="rfq_sub">收到图纸或规格参数后 4 个工作小时内由 DFM 工艺工程师提供可制造性评审与阶梯报价。</p>
+        </div>
+
+        <div class="rfq-layout">
+          <form class="rfq-form" id="rfq-form" novalidate>
+            <div class="rfq-basket-banner" id="rfq-basket-banner"></div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="rfq-name" data-i18n="rfq_name">联系人姓名 *</label>
+                <input type="text" id="rfq-name" name="name" class="input-field" required placeholder="例如：张工 / Alex Chen">
+                <span class="field-error" id="err-rfq-name" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="rfq-company" data-i18n="rfq_company">公司 / 研发机构 *</label>
+                <input type="text" id="rfq-company" name="company" class="input-field" required placeholder="例如：星轨机器人科技有限公司">
+                <span class="field-error" id="err-rfq-company" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="rfq-email" data-i18n="rfq_email">工作邮箱 *</label>
+                <input type="email" id="rfq-email" name="email" class="input-field" required placeholder="name@company.example">
+                <span class="field-error" id="err-rfq-email" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="rfq-process" data-i18n="rfq_process">主要工艺需求</label>
+                <select id="rfq-process" name="process" class="select-field">
+                  <option value="5axis">5-Axis CNC Milling / 五轴联动铣削</option>
+                  <option value="swiss">Swiss Micro Turning / 精密走心车削</option>
+                  <option value="millturn">Mill-Turn Composite / 车铣复合</option>
+                  <option value="edm">Precision Wire EDM / 慢走丝线切割</option>
+                  <option value="multi">Multi-Process Turnkey / 综合一站式加工</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="rfq-tolerance" data-i18n="rfq_tol">最严公差要求</label>
+                <select id="rfq-tolerance" name="tolerance" class="select-field">
+                  <option value="±0.020 mm">±0.020 mm (Standard)</option>
+                  <option value="±0.005 mm" selected>±0.005 mm (Precision)</option>
+                  <option value="±0.002 mm">±0.002 mm (Ultra-Precision)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="rfq-cad" data-i18n="rfq_cad">图纸格式</label>
+                <select id="rfq-cad" name="cad" class="select-field">
+                  <option value="STEP (.stp/.step) + 2D PDF">STEP (.stp/.step) + 2D PDF</option>
+                  <option value="IGES / Parasolid">IGES / Parasolid</option>
+                  <option value="SolidWorks (.sldprt)">SolidWorks (.sldprt)</option>
+                  <option value="2D DXF / PDF Only">2D DXF / PDF Only</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="rfq-notes" data-i18n="rfq_notes">零件需求说明（材料、批量、表面处理或参考 SKU）*</label>
+              <textarea id="rfq-notes" name="notes" rows="5" class="textarea-field" required placeholder="请描述关键尺寸公差、预计批量与目标交期（至少 10 个字符）…"></textarea>
+              <span class="field-error" id="err-rfq-notes" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary btn-lg" data-i18n="rfq_submit">生成技术询盘单</button>
+              <button type="reset" class="btn-outline" id="rfq-reset-btn" data-i18n="rfq_reset">清空表单</button>
+            </div>
+          </form>
+
+          <aside class="rfq-sidebar">
+            <div class="rfq-info-card">
+              <span class="status-tag mono">DFM REVIEW · 4H SLA</span>
+              <h3 data-i18n="rfq_side_title">4 小时 DFM 工程响应承诺</h3>
+              <p data-i18n="rfq_side_p1">每份询盘由 8 年以上经验的工艺工程师审核公差合理性与装夹成本，而非自动套价。</p>
+              <ul class="check-list">
+                <li data-i18n="rfq_side_li1">支持签署双边 NDA 保密协议后再传输三维模型</li>
+                <li data-i18n="rfq_side_li2">提供关键特征公差优化建议以降低 15%–30% 加工成本</li>
+                <li data-i18n="rfq_side_li3">本页为纯静态离线参考站，提交后在本地生成询盘回执并可导出 JSON，不向外部服务器上传数据</li>
+              </ul>
+
+              <div class="direct-contact mono">
+                <div>EMAIL: rfq@kestrel-precision.example</div>
+                <div>TEL: +86 (0512) 0100-8351</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Industrial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <img src="assets/logo.svg" alt="" width="32" height="32">
+          <div>
+            <strong id="footer-company-name">隼翼精密零部件有限公司</strong>
+            <div class="mono footer-domain">kestrel-precision.example</div>
+          </div>
+        </div>
+        <p class="footer-desc" id="footer-tagline">微米级五轴精密制造 · 为严苛工业而生</p>
+      </div>
+
+      <div>
+        <h4 data-i18n="footer_links">站内导航</h4>
+        <ul class="footer-links">
+          <li><a href="#capabilities" data-i18n="nav_capabilities">精密工艺</a></li>
+          <li><a href="#products" data-i18n="nav_products">产品目录</a></li>
+          <li><a href="#estimator" data-i18n="nav_estimator">交期估算</a></li>
+          <li><a href="#quality" data-i18n="nav_quality">质量体系</a></li>
+          <li><a href="#cases" data-i18n="nav_cases">行业案例</a></li>
+          <li><a href="#rfq" data-i18n="nav_rfq">获取报价</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 data-i18n="footer_contact">联系方式（虚构示范）</h4>
+        <ul class="footer-meta">
+          <li id="footer-address">中国江苏省苏州工业园区启明精密制造大道 188 号（虚构示范地址）</li>
+          <li class="mono">+86 (0512) 0100-8351</li>
+          <li class="mono">rfq@kestrel-precision.example</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 data-i18n="footer_compliance">合规与示范说明</h4>
+        <p class="footer-notice" id="footer-notice">本企业及所有认证编号、地址与联系方式均为 ClawHunt #8351 评测任务虚构示范数据。</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span data-i18n="footer_copy">© 2026 隼翼精密零部件有限公司（Kestrel Precision Components · Fictional Demo）</span>
+      <span class="mono">ZERO-DEPENDENCY STATIC BUILD · CC0 ASSETS</span>
+    </div>
+  </footer>
+
+  <!-- Product Spec Modal -->
+  <div class="modal-backdrop" id="spec-modal" role="dialog" aria-modal="true" aria-labelledby="spec-modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="mono modal-sku" id="spec-modal-sku">KP-HD-01</span>
+          <h3 id="spec-modal-title">精密零件工程规格书</h3>
+        </div>
+        <button type="button" class="icon-close-btn" id="spec-modal-close" aria-label="Close spec sheet">&times;</button>
+      </div>
+      <div class="modal-body" id="spec-modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-outline" id="spec-modal-dismiss" data-i18n="modal_close">关闭窗口</button>
+        <button type="button" class="btn-primary" id="spec-modal-add-btn" data-i18n="prod_btn_add">加入询价</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RFQ Basket Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="tray-drawer" role="dialog" aria-modal="true" aria-labelledby="tray-drawer-title" hidden>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h3 id="tray-drawer-title" data-i18n="tray_title">询价清单（RFQ Tray）</h3>
+        <button type="button" class="icon-close-btn" id="tray-close-btn" aria-label="Close RFQ list">&times;</button>
+      </div>
+      <div class="drawer-body" id="tray-list-body"></div>
+      <div class="drawer-footer">
+        <div class="tray-summary mono" id="tray-summary-text"></div>
+        <div class="drawer-actions">
+          <button type="button" class="btn-outline" id="tray-clear-btn" data-i18n="tray_clear_btn">清空清单</button>
+          <button type="button" class="btn-primary" id="tray-fill-btn" data-i18n="tray_fill_btn">一键填入询盘表单</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RFQ Submission Confirmation Modal -->
+  <div class="modal-backdrop" id="receipt-modal" role="dialog" aria-modal="true" aria-labelledby="receipt-modal-title" hidden>
+    <div class="modal-dialog modal-dialog-sm">
+      <div class="modal-header">
+        <div>
+          <span class="status-tag mono">VALIDATED · LOCAL RECEIPT</span>
+          <h3 id="receipt-modal-title" data-i18n="receipt_title">技术询盘回执已生成</h3>
+        </div>
+        <button type="button" class="icon-close-btn" id="receipt-close-btn" aria-label="Close receipt">&times;</button>
+      </div>
+      <div class="modal-body" id="receipt-modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-outline" id="receipt-dismiss-btn" data-i18n="modal_close">关闭窗口</button>
+        <button type="button" class="btn-primary" id="receipt-download-btn" data-i18n="receipt_download">下载 JSON 询盘单</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

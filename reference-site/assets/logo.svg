@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="Kestrel Precision Logo">
+  <rect x="2" y="2" width="36" height="36" rx="6" fill="#0F172A"/>
+  <circle cx="20" cy="20" r="12" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <path d="M12 11h4v18h-4z" fill="#F8FAFC"/>
+  <path d="M17.5 20L27 11h5l-9.5 9L32 29h-5l-9.5-9z" fill="#C2410C"/>
+  <circle cx="20" cy="20" r="2.2" fill="#0F766E"/>
+  <line x1="20" y1="4" x2="20" y2="8" stroke="#C2410C" stroke-width="1.5"/>
+  <line x1="20" y1="32" x2="20" y2="36" stroke="#C2410C" stroke-width="1.5"/>
+  <line x1="4" y1="20" x2="8" y2="20" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="32" y1="20" x2="36" y2="20" stroke="#94A3B8" stroke-width="1.2"/>
+</svg>

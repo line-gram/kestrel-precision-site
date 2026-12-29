@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" role="img" aria-label="High-Response Hydraulic Servo Valve Spool Schematic">
+  <rect width="360" height="220" fill="#F8FAFC"/>
+  <path d="M0 44h360M0 88h360M0 132h360M0 176h360M60 0v220M120 0v220M180 0v220M240 0v220M300 0v220" stroke="#E2E8F0" stroke-width="0.7"/>
+  <!-- 4-Land Servo Spool -->
+  <g transform="translate(26, 110)">
+    <line x1="-8" y1="0" x2="316" y2="0" stroke="#0F766E" stroke-width="1" stroke-dasharray="12 3 2 3"/>
+    <path d="M 10 -12 H 28 V -28 H 66 V -14 H 104 V -28 H 146 V -14 H 184 V -28 H 226 V -14 H 264 V -28 H 294 V -12 H 304 V 12 H 294 V 28 H 264 V 14 H 226 V 28 H 184 V 14 H 146 V 28 H 104 V 14 H 66 V 28 H 28 V 12 H 10 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+    <!-- Highlight sharp metering edges -->
+    <g stroke="#C2410C" stroke-width="2.2">
+      <line x1="66" y1="-28" x2="66" y2="-14"/>
+      <line x1="104" y1="-28" x2="104" y2="-14"/>
+      <line x1="146" y1="-28" x2="146" y2="-14"/>
+      <line x1="184" y1="-28" x2="184" y2="-14"/>
+      <line x1="226" y1="-28" x2="226" y2="-14"/>
+      <line x1="264" y1="-28" x2="264" y2="-14"/>
+    </g>
+    <text x="156" y="-44" text-anchor="middle" fill="#C2410C" font-family="ui-monospace, monospace" font-size="10" font-weight="600">METERING EDGES R ≤ 0.008 mm</text>
+    <line x1="28" y1="48" x2="294" y2="48" stroke="#0F172A" stroke-width="1"/>
+    <text x="161" y="65" text-anchor="middle" fill="#0F172A" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Ø12.000 ±0.002 · HRC 58 · Ra 0.1</text>
+  </g>
+  <rect x="10" y="10" width="114" height="20" rx="3" fill="#0F172A"/>
+  <text x="67" y="24" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10">KP-HY-05 · 440C</text>
+</svg>
